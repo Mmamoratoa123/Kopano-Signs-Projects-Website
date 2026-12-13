@@ -1,0 +1,146 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Kopano Signs and Projects</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+        <a href="index.html" class="logo">
+        <img src="images/logo/Kopano Signs & Projects Logo (3).png"
+         alt="Kopano Signs and Projects Logo">
+        </a>
+
+        <button class="menu-toggle">☰</button>
+
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="services.html">Services</a>
+            <a href="projects.html">Projects</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html" class="active">Contact</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+
+    <section class="page-heading">
+        <div class="container">
+            <div class="eyebrow">Get in touch</div>
+            <h1>Let's Discuss Your Project</h1>
+            <p>
+                Have a question or need a quotation?
+                Contact Kopano Signs and Projects.
+            </p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container contact-grid">
+
+            <div class="contact-box">
+
+                <h2 class="section-title">Contact Information</h2>
+
+                <p>
+                    <strong>Contact Person</strong><br>
+                    Samuel Thabang Mashile
+                </p>
+
+                <p>
+                    <strong>Phone / WhatsApp</strong><br>
+                    <a href="tel:+27650337021">
+                        065 033 7021
+                    </a>
+                </p>
+
+                <p>
+                    <strong>Business Address</strong><br>
+                    314 Block HH,<br>
+                    Soshanguve, 0152,<br>
+                    South Africa.
+                </p>
+
+                <p>
+                    <strong>Business Name</strong><br>
+                    Kopano Signs and Projects
+                </p>
+
+                <a class="btn"
+                   href="https://wa.me/27650337021">
+                    Chat on WhatsApp
+                </a>
+
+            </div>
+
+            <form class="contact-form" id="contactForm">
+
+                <h2 class="section-title">Send an Enquiry</h2>
+
+                <p class="description">
+                    Complete the details below to start
+                    a WhatsApp conversation.
+                </p>
+
+                <label for="name">Full Name</label>
+                <input
+                    type="text"
+                    id="name"
+                    placeholder="Your full name"
+                    required
+                >
+
+                <label for="phone">Phone Number</label>
+                <input
+                    type="tel"
+                    id="phone"
+                    placeholder="Your phone number"
+                    required
+                >
+
+                <label for="service">Service Required</label>
+                <select id="service" required
+                    style="width:100%;padding:13px;border-radius:7px;border:1px solid var(--border);background:#0c0b11;color:white;font:inherit;">
+
+                    <option value="">Select a service</option>
+                    <option value="Signage">Signage</option>
+                    <option value="Welding">Welding</option>
+                    <option value="Gates">Gates</option>
+                    <option value="Other Project">Other Project</option>
+
+                </select>
+
+                <label for="message">Project Description</label>
+                <textarea
+                    id="message"
+                    placeholder="Tell us about your project..."
+                    required
+                ></textarea>
+
+                <button type="submit" class="btn">
+                    Send Enquiry on WhatsApp
+                </button>
+
+            </form>
+
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <div class="container footer-content">
+        <p>© <span id="year"></span> Kopano Signs and Projects.</p>
+        <p><a href="https://wa.me/27650337021">WhatsApp: 065 033 7021</a></p>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

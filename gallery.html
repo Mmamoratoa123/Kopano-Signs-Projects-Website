@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | Kopano Signs and Projects</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+     <a href="index.html" class="logo">
+        <img src="images/logo/Kopano Signs & Projects Logo (3).png"
+         alt="Kopano Signs and Projects Logo">
+        </a>
+
+        <button class="menu-toggle">☰</button>
+
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="services.html">Services</a>
+            <a href="projects.html">Projects</a>
+            <a href="gallery.html" class="active">Gallery</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </div>
+</header>
+
+
+<main class="gallery-page">
+    <section class="gallery-hero">
+        <span class="gallery-label">OUR WORK</span>
+        <h1>Projects That Speak <span>For Themselves.</span></h1>
+        <p>
+            Explore selected work by Kopano Signs and Projects.
+            We take pride in bringing ideas to life through
+            quality workmanship and practical solutions.
+        </p>
+    </section>
+
+    <section class="gallery-section">
+        <div class="gallery-heading">
+            <div>
+                <span class="gallery-label">PROJECT SHOWCASE</span>
+                <h2>Our Gallery</h2>
+            </div>
+            <p>30 selected project photographs</p>
+        </div>
+
+        <div class="gallery-grid" id="projectGallery"></div>
+    </section>
+</main>
+
+<!-- Image preview -->
+<div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" id="lightboxClose"
+        aria-label="Close preview">&times;</button>
+
+    <button class="lightbox-arrow prev" id="lightboxPrev"
+        aria-label="Previous image">&#10094;</button>
+
+    <div class="lightbox-content">
+        <img id="lightboxImage" src="" alt="Project photograph">
+        <p id="lightboxCaption"></p>
+    </div>
+
+    <button class="lightbox-arrow next" id="lightboxNext"
+        aria-label="Next image">&#10095;</button>
+</div>
+<script src="script.js"></script>
+</body>
